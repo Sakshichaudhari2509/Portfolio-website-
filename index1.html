@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Sakshi | Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- CSS -->
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, sans-serif;
+        }
+
+        body {
+            background: #f4f6f8;
+            color: #333;
+        }
+
+        header {
+            background: #1e293b;
+            padding: 15px 50px;
+            position: fixed;
+            width: 100%;
+            top: 0;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        nav h2 {
+            color: #38bdf8;
+        }
+
+        nav ul {
+            list-style: none;
+            display: flex;
+            gap: 20px;
+        }
+
+        nav ul li a {
+            text-decoration: none;
+            color: white;
+            font-weight: bold;
+        }
+
+        nav ul li a:hover {
+            color: #38bdf8;
+        }
+
+        section {
+            padding: 80px 50px;
+            min-height: 100vh;
+        }
+
+        .home {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            background: linear-gradient(to right, #0f172a, #1e293b);
+            color: white;
+        }
+
+        .home h1 span {
+            color: #38bdf8;
+        }
+
+        .about, .skills, .projects, .contact {
+            background: white;
+            margin: 20px;
+            border-radius: 10px;
+            padding: 40px;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            color: #1e293b;
+        }
+
+        .skills ul {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 15px;
+        }
+
+        .skills li {
+            background: #e2e8f0;
+            padding: 10px;
+            border-radius: 5px;
+            text-align: center;
+        }
+
+        .projects .card {
+            background: #e2e8f0;
+            padding: 20px;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+
+        .contact input, .contact textarea {
+            width: 100%;
+            padding: 10px;
+            margin-bottom: 10px;
+        }
+
+        .contact button {
+            padding: 10px 20px;
+            background: #1e293b;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+
+        footer {
+            text-align: center;
+            padding: 15px;
+            background: #1e293b;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <nav>
+        <h2>Portfolio</h2>
+        <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+    </nav>
+</header>
+
+<section class="home" id="home">
+    <div>
+        <h1>Hi, I'm <span>Sakshi Chaudhari</span></h1>
+        <p>Full Stack Developer | Web Developer</p>
+    </div>
+</section>
+
+<section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+        I am a passionate web developer with experience in HTML, CSS, JavaScript,
+        Java, Spring Boot, and SQL. I love building responsive and user-friendly websites.
+    </p>
+</section>
+
+<section class="skills" id="skills">
+    <h2>Skills</h2>
+    <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Java</li>
+        <li>Spring Boot</li>
+        <li>SQL</li>
+    </ul>
+</section>
+
+<section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="card">
+        <h3>Online Banking Application</h3>
+        <p>Designed frontend using HTML, CSS, JavaScript.</p>
+    </div>
+    <div class="card">
+        <h3>Music Player</h3>
+        <p>Web-based music player with play, pause and track controls.</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <form onsubmit="sendMessage(event)">
+        <input type="text" placeholder="Your Name" required>
+        <input type="email" placeholder="Your Email" required>
+        <textarea placeholder="Your Message" rows="4" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 Sakshi Chaudhari | Portfolio</p>
+</footer>
+
+<!-- JavaScript -->
+<script>
+    function sendMessage(e) {
+        e.preventDefault();
+        alert("Message sent successfully!");
+    }
+</script>
+
+</body>
+</html>
